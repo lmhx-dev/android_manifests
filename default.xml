@@ -4,7 +4,7 @@
   <remote name="lmhx-dev" fetch="https://github.com/lmhx-dev" />
   <remote name="lmhx-dev3" fetch="https://gitlab.com/lmhx-dev3" />
 
-  <project path="device/realme/lafa" name="android_device_realme_lafa" remote="lmhx-dev" revision="lineage-24.0" />
+  <project path="device/realme/lafa" name="android_device_realme_lafa" remote="lmhx-dev" revision="lineage-24.0-MistOS" />
   <project path="device/oneplus/sm8850-common" name="android_device_oneplus_sm8850-common" remote="lmhx-dev" revision="lineage-24.0-qpr2" />
 
   <project path="vendor/realme/lafa" name="proprietary_vendor_realme_lafa" remote="lmhx-dev3" revision="lineage-24.0" />
@@ -14,5 +14,5 @@
   <project path="kernel/platform/kernel-6.12/vendor/oneplus/sm8850-modules" name="android_kernel_oneplus_sm8850-modules" remote="lmhx-dev" revision="lineage-24.0-qpr2" />
   <project path="kernel/platform/kernel-6.12/vendor/oneplus/sm8850-devicetrees" name="android_kernel_oneplus_sm8850-devicetrees" remote="lmhx-dev" revision="lineage-24.0" />
 
-  <project path="hardware/oplus" name="android_hardware_oplus" remote="lmhx-dev" revision="lafa-lineageos-24.0" />
+  <project path="hardware/oplus" name="android_hardware_oplus" remote="lmhx-dev" revision="lafa-lineageos-24.0-MistOS" />
 </manifest>
